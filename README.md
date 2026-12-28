@@ -4,6 +4,11 @@
 
 A V5.3.1 mantém o controle físico de estoque da V5.2.x e adiciona sincronização automática em tempo real entre Escola, SME e Almoxarifado. Nesta revisão, a escola também pode editar ou excluir seus próprios pedidos até a autorização pela SME; depois da autorização, o bloqueio é aplicado tanto na interface quanto no banco de dados. O saldo continua sendo mantido pelo almoxarifado, consultado pela SME, usado para limitar as solicitações das escolas e baixado automaticamente quando a remessa sai do almoxarifado.
 
+## Acesso ao SUPRIR Educação
+
+- [Portal de acesso ao SUPRIR Educação](https://suprir.caninde.codeedu.dev/) — entrada das equipes autorizadas.
+- [Informações sobre o SUPRIR Educação](https://suprir.caninde.codeedu.dev/informacoes) — apresentação pública do sistema, fluxo de materiais e orientações de acesso, sem necessidade de login.
+
 ## Fluxo operacional
 
 1. **Almoxarifado** cadastra o material e registra as entradas de estoque.
